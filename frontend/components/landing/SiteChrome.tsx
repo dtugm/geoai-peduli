@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import CreditsTooltip from "@/components/landing/CreditsTooltip";
+
 export function SiteHeader() {
   return (
     <header className="absolute inset-x-0 top-0 z-20">
@@ -30,6 +32,7 @@ export function SiteHeader() {
           >
             Cara membantu
           </Link>
+          <CreditsTooltip />
         </nav>
       </div>
     </header>
